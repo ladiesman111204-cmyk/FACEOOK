@@ -1,0 +1,284 @@
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f2f3f5;
+}
+
+.container{
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:0 40px;
+    box-sizing:border-box;
+}
+
+/* LEFT SIDE */
+
+.left-column{
+    width:58%;
+    padding-left:10px;
+}
+
+.logo{
+    width:60px;
+    margin-bottom:20px;
+}
+
+.collage-img{
+    width:520px;
+    max-width:100%;
+    display:block;
+}
+
+.explore-headline{
+    font-size:78px;
+    font-weight:700;
+    line-height:0.9;
+    margin-top:15px;
+    margin-bottom:0;
+}
+
+.text-blue{
+    color:#1877f2;
+}
+
+/* RIGHT SIDE */
+
+.right-column{
+    width:42%;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border-left:1px solid #d8d8d8;
+}
+
+.login-box{
+    width:550px;
+    background:transparent;
+    box-shadow:none;
+    padding:0;
+}
+
+.login-box h2{
+    margin-bottom:20px;
+}
+
+.login-box input{
+    width:100%;
+    padding:18px;
+    margin-bottom:12px;
+
+    border:1px solid #d7d7d7;
+    border-radius:18px;
+
+    box-sizing:border-box;
+    font-size:18px;
+}
+
+.login-btn{
+    width:100%;
+    padding:18px;
+    border:none;
+    border-radius:30px;
+
+    background:#1877f2;
+    color:white;
+
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.forgot{
+    display:block;
+    text-align:center;
+    margin:20px 0;
+    text-decoration:none;
+    color:black;
+    font-size:18px;
+}
+
+hr{
+    display:none;
+}
+
+.create-btn{
+    width:100%;
+    padding:18px;
+
+    border:2px solid #1877f2;
+    border-radius:30px;
+
+    background:transparent;
+    color:#1877f2;
+
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+.left-column{
+    position: relative;
+    width: 55%;
+}
+
+.collage-wrapper{
+    margin-left: 280px; /* pushes image toward center */
+}
+
+.middle-image{
+    width: 1000px;
+    display: block;
+}
+
+.explore-text{
+    position: absolute;
+
+    left: 0;
+    top: 280px;
+
+    font-size: 80px;
+    line-height: 0.9;
+    font-weight: 700;
+    margin: 0;
+}
+
+.text-blue{
+    color:#1877f2;
+}
+
+.language-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+    padding: 15px 20px;
+
+    background: #f2f3f5;
+    border-top: 1px solid #dadde1;
+
+    box-sizing: border-box;
+}
+
+.language-footer a {
+    text-decoration: none;
+    color: #737373;
+    font-size: 14px;
+}
+
+.language-footer a:hover {
+    text-decoration: underline;
+}
+
+.meta-section{
+    margin-top:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:6px;
+}
+
+.meta-logo{
+    width:28px;
+    height:auto;
+}
+
+.meta-section span{
+    font-size:20px;
+    color:#65676b;
+    font-weight:500;
+}
+
+/* Mobile & Tablet Responsive Design */
+@media screen and (max-width: 768px) {
+
+    .container {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        gap: 30px;
+    }
+
+    .left-column,
+    .right-column {
+        width: 100%;
+        max-width: 450px;
+        border-left: none;
+    }
+
+    .logo {
+        width: 50px;
+        display: block;
+        margin: 0 auto 20px;
+    }
+
+    .collage-wrapper {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .collage-img {
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+    }
+
+    .explore-headline {
+        position: static;
+        text-align: center;
+        font-size: 45px;
+        line-height: 1;
+        margin-top: 20px;
+    }
+
+    .login-box {
+        width: 100%;
+    }
+
+    .login-box input,
+    .login-btn,
+    .create-btn {
+        width: 100%;
+    }
+
+    .language-footer {
+        position: static;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 15px;
+    }
+}
+
+/* Default (desktop) stays the same */
+.middle-image {
+    display: block;
+}
+
+.explore-text {
+    display: block;
+}
+
+/* MOBILE VIEW */
+@media screen and (max-width: 768px) {
+
+    .middle-image {
+        display: none;
+    }
+
+    .explore-text {
+        display: none;
+    }
+}
